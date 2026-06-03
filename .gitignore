@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.vscode/
+utils/best_hybrid_v4_transformer.keras
